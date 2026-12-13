@@ -1,0 +1,19 @@
+{
+  "name": "noc-proxy-probe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servicio temporal aislado para validacion empirica de trust proxy en Render sin base de datos ni credenciales NOC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test --test-concurrency=1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "4.22.3",
+    "ipaddr.js": "1.9.1",
+    "proxy-addr": "2.0.8"
+  }
+}
